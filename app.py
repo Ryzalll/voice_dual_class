@@ -12,8 +12,8 @@ from librosa import effects as _effects
 st.set_page_config(page_title="Deteksi BUKA/TUTUP & AZHARI/RIZAL", page_icon="🎙️", layout="centered")
 
 MODELS_DIR = Path("./models")
-MODEL_TARGET = MODELS_DIR / "model_all_features.joblib"
-MODEL_NAME   = MODELS_DIR / "model_name_all_features.joblib"
+MODEL_TARGET = MODELS_DIR / "model_all_features_fs0p6.joblib"
+MODEL_NAME   = MODELS_DIR / "model_name_all_features_fs0p6.joblib"
 
 # Mic recorder opsional
 try:
